@@ -1,4 +1,5 @@
 # Ardu_bot
+```
 int sp = 90;
 int tsp = 80;
 int gr = 500;
@@ -231,3 +232,5 @@ float IR() {
   }
   return s / 10;
 }
+
+```
